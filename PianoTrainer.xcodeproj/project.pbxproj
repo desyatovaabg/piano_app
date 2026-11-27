@@ -31,11 +31,8 @@
 			membershipExceptions = (
 				Features/Player/.gitkeep,
 				Features/Settings/.gitkeep,
-				Import/.gitkeep,
-				Models/.gitkeep,
 				Recognition/.gitkeep,
 				Rendering/.gitkeep,
-				Resources/Samples/.gitkeep,
 			);
 			target = A10000000000000000000010 /* PianoTrainer */;
 		};
