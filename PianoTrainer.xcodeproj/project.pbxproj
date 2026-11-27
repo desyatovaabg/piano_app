@@ -29,10 +29,8 @@
 		A10000000000000000000070 /* Exceptions for "PianoTrainer" folder in "PianoTrainer" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Features/Player/.gitkeep,
 				Features/Settings/.gitkeep,
 				Recognition/.gitkeep,
-				Rendering/.gitkeep,
 			);
 			target = A10000000000000000000010 /* PianoTrainer */;
 		};
